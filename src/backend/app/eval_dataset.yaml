@@ -1,0 +1,126 @@
+- query: "Find a 2 bedroom apartment in Seattle under 3000 dollars"
+  expected:
+    - "b9088b93-0be1-4f58-9d2b-fcaaa1ab9b73"
+    - "d94f4f85-3f60-47d8-9adb-179df307848a"
+
+- query: "How much does a 2 bathroom apartment in Charlotte cost?"
+  expected:
+    - "0136d2ae-0322-40f2-b9b4-c777eb816346"
+    - "371e1458-e93a-4c08-9dec-77eb73d25a42"
+
+- query: "Looking for a 2 bedroom rental in San Francisco"
+  expected:
+    - "0dab3ebe-897b-4496-b20e-8631b5eea9c9"
+
+- query: "Find me an apartment in Chicago for less than 2000 dollars"
+  expected:
+    - "0aa35216-e7e7-4488-9364-a0efc05d3177"
+    - "5c65f834-87c0-4b55-aa02-c4731556d88b"
+    - "5cc79703-e1de-493b-9499-141354a3998d"
+    - "9032c9b3-2b31-492e-ba4e-b4ad8edaa545"
+    - "a6131dc5-4fd7-475a-83a0-f8b629ec806b"
+    - "b4925fdd-d7d5-4783-8156-357cf0173eb3"
+    - "bc96c697-4dc0-4855-a6aa-70a4c340b2fd"
+    - "d72b5883-ee4e-4fcd-b8f9-548acc6d7878"
+    - "d9e8e74b-dc40-41e9-81ce-6a124c61a1a4"
+    - "ece4b179-229e-4e26-a859-c7c49b045f85"
+    - "fd23d6ae-5451-4e3c-986a-08a98fa53043"
+
+- query: "Show me apartments in Los Angeles with 2 bathrooms"
+  expected:
+    - "18a4e415-cb83-4421-a6c1-3ac77a547f5a"
+    - "83bcda93-11bf-4dc9-9522-a33c7d00842b"
+
+- query: "Show me apartments with 2 bedrooms and 2 bathrooms in Los Angeles"
+  expected:
+    - "83bcda93-11bf-4dc9-9522-a33c7d00842b"
+    - "18a4e415-cb83-4421-a6c1-3ac77a547f5a"
+
+- query: "Find a family house with 2 bedrooms in Dallas"
+  expected:
+    - "94c4a237-8e02-4e7b-a5b1-f025e84c8830"
+
+
+- query: "How much is a 2 bedroom apartment in Miami?"
+  expected:
+    - "0194f09d-6e21-4918-a4af-cc93b3c1bfe4"
+
+- query: "Looking for cheap rentals in Houston under 1500 dollars"
+  expected:
+    - "2d58ff4a-febe-4cd4-8d68-49cceb97bfd6"
+    - "50fc41d2-a512-4f7a-b84c-f3d00a4d3d7d"
+    - "6863ba4d-bf95-46f0-a535-af7f7e3fed21"
+    - "81d03bc2-7d9d-4465-bde8-091972109402"
+    - "84eb0bef-5b41-49a9-b2f4-9df9391b80b4"
+    - "8a0156c0-f0eb-4885-95de-fda8d04e176f"
+    - "8e49ed77-21b9-4046-91d9-eb96b3cac2e5"
+    - "9f5bbe8c-40c7-439b-baf8-0cb31d8b63ff"
+    - "a5cc991a-cac1-431b-b9cd-56caf794fd8c"
+    - "cce25fd1-7375-4e05-832c-d9d70cc7f0a1"
+    - "d5388aac-ee95-4c13-b44f-3658abf03478"
+    - "e11c9066-b2d2-4792-9de0-7f29df1ece48"
+    - "fcaccdca-f262-4e73-b857-8092fafae17f"
+
+
+- query: "Find me apartments with 2 bedrooms in Denver"
+  expected:
+    - "0fca9ff4-f386-4c7c-8a25-29df64c6b695"
+    - "ce9d2180-93f1-4c91-b7fb-768d4a4bd09d"
+
+- query: "What is the rent for a 2 bedroom apartment in San Jose?"
+  expected:
+    - "6fd4b1c7-6337-4d24-9b87-82565e6ae522"
+
+- query: "Show apartments in Washington DC under 2500 dollars"
+  expected:
+    - "68016073-5c40-4422-b82e-62c4e8d74459"
+    - "b943d8c6-b698-4065-8941-64eaa9c085a8"
+    - "c7c11f71-fc36-43cb-bca5-c457739453a2"
+
+- query: "Looking for a studio apartment in Philadelphia"
+  expected:
+    - "3734095e-d2d7-4b20-b433-4f3e5028de01"
+    - "4ac900a0-3788-4995-933e-5ad8f00ec5d2"
+
+- query: "Find rentals in Austin with 2 bedrooms"
+  expected:
+    - "1241f499-d4f8-4afd-b24b-9651ea1fcf86"
+    - "4768be06-2561-47c5-b9b5-e3fd9ff19f83"
+    - "4d915fb6-5c44-4416-9f98-f70382d1a706"
+    - "65d38358-880c-45b0-9a83-3f2f0ae4af31"
+    - "75bd3183-e7d0-4cde-944a-ff00ae0b51af"
+    - "c6f65045-79f9-404d-8326-6f5851e00e07"
+    - "e04c649e-fcd0-4b8a-bea6-567a6245e6c0"
+
+- query: "How much does a house with 1 bedrooms cost in Phoenix?"
+  expected:
+    - "9931ca16-d5b5-485e-aa4a-7e8a64378eec"
+
+- query: "Looking for an apartment in San Jose under 2200 dollars"
+  expected:
+    - "98996062-97bb-491a-a0b9-9679045a35ed"
+
+- query: "Find me 1 bedroom rentals in Portland"
+  expected:
+    - "4d529590-03b1-4b62-9e11-88bee84e83ae"
+    - "5c6dd399-ecf0-4252-9c63-ce2843d68235"
+    - "690eccb6-b4a5-429d-b595-aad27eb696a6"
+    - "a52820df-13f1-463e-b6b2-5c5e4be1883d"
+
+- query: "What is the price of a 1 bedroom apartment in Atlanta?"
+  expected:
+    - "15f4825b-e0d4-43eb-8b0c-e80e75bc7610"
+
+- query: "Show me apartments with 1 bathrooms in Oakland"
+  expected:
+    - "39603b65-6b4e-4601-b1be-8a6d8557f216"
+    - "6858a44b-6316-40ef-a3ef-add9f62d9718"
+    - "69645f61-3d84-4b33-834c-24821985c588"
+    - "bc9edb67-833a-46f8-be1a-cca7d9394478"
+    - "c30d889f-f4d5-470b-97f8-6ba39dabaef0"
+    - "e8eb4219-a58c-4412-92dc-3e58358b4ede"
+
+- query: "Looking for cheap apartments in Orlando under 1800 dollars"
+  expected:
+    - "5292677a-5294-4efa-a814-083daf18ac83"
+

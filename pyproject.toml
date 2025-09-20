@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "rag-rental"
+version = "0.1.0"
+description = "RAG-Rental"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "app", from = "src/backend" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+# web/api
+fastapi = "^0.112"
+uvicorn = { extras = ["standard"], version = "^0.30" }
+requests = "^2.32"
+python-dotenv = "^1.0"
+
+# LLM + векторы + граф
+openai = "^1.40"
+neo4j = "^5.23"
+qdrant-client = ">=1.9,<2.0"
+
+# (LangChain убрали из обязательных, добавим опционально позже)
+langgraph = ">=0.2,<0.3"
+langchain-core = ">=0.3,<0.4"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.8"
+ruff = "^0.6"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
